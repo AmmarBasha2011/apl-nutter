@@ -1,0 +1,20 @@
+{
+  "name": "nutter",
+  "package": "nutter",
+  "version": "1.0.0",
+  "title": "مكتبة nutter — مكتبة cli للغة APL للغة APL",
+  "description": "مكتبة cli للغة APL. كلمات عربية للغة APL تلف حزمة cli.",
+  "entry": "nutter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nutter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nutter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nutter"
+}
